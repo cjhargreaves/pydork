@@ -1,18 +1,24 @@
-pydork
+# pydork
 
-surely better than pytorch
+Surely better than PyTorch.
 
+## Classical ML
 
-- classical
+- [x] Perceptron
+- [x] Linear Regression
+- [x] Logistic Regression
+- [x] Softmax Regression
 
-perceptron
+## Core
 
-linear regression
+- [x] Scalar-based Autograd (Value)
+- [ ] Tensor-based Autograd
 
-softmax regression
+## Neural Networks
 
-logistic regression
-
-- core
-
-backprop engine value based
+- [ ] Linear Layers
+- [ ] Activation Functions
+- [ ] Loss Functions
+- [ ] Optimizers
+- [ ] Convolutional Layers
+- [ ] Attention
