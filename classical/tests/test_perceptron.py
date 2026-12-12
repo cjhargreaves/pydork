@@ -1,6 +1,6 @@
-from models.perceptron import Perceptron
-from data import load_banknotes, train_test_split
-from tests.evaluate import evaluate
+from classical.perceptron import Perceptron
+from classical.data import load_banknotes, train_test_split
+from classical.tests.evaluate import evaluate
 
 X, y = load_banknotes()
 X_train, X_test, y_train, y_test = train_test_split(X, y)

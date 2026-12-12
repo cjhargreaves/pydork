@@ -1,6 +1,6 @@
-from models.linear_regression import Linear
-from data import load_wine, train_test_split
-from tests.evaluate import evaluate_regression
+from classical.linear_regression import Linear
+from classical.data import load_wine, train_test_split
+from classical.tests.evaluate import evaluate_regression
 
 X, y = load_wine()
 X_train, X_test, y_train, y_test = train_test_split(X, y)
