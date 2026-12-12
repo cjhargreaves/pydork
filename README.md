@@ -1,7 +1,13 @@
 pydork
 
-studying cs189 by implementing my own library
-
 surely better than pytorch
 
 
+- classical
+perceptron
+linear regression
+softmax regression
+logistic regression
+
+- core
+backprop engine value based
