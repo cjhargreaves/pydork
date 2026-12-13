@@ -16,6 +16,7 @@ Surely better than PyTorch.
 
 ## Neural Networks
 
+- [x] Scalar-based Neuron, Layer, MLP
 - [ ] Linear Layers
 - [ ] Activation Functions
 - [ ] Loss Functions

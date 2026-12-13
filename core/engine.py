@@ -44,19 +44,25 @@ class Value:
         out._backward = _backward
         return out
 
+    def __neg__(self):
+        return self * -1
+
+    def __sub__(self, other):
+        return self + (-other)
+
+    def __truediv__(self, other):
+        return self * other**-1
+
     def __rmul__(self, other):
         return self * other
 
     def __radd__(self, other):
         return self + other
 
-    def __truediv__(self, other):
+    def __rtruediv__(self, other):
         return self * other**-1
 
-    def __neg__(self):
-        return self * -1
-
-    def __sub__(self, other):
+    def __rsub__(self, other):
         return self + (-other)
 
     def tanh(self):
