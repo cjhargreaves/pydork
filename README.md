@@ -16,10 +16,11 @@ Surely better than PyTorch.
 
 ## Neural Networks
 
-- [x] Scalar-based Neuron, Layer, MLP
+- [x] Multilayer Perceptron (on scalar `Value`)
 - [ ] Linear Layers
 - [ ] Activation Functions
 - [ ] Loss Functions
 - [ ] Optimizers
+- [ ] Multilayer Perceptron (on Tensor)
 - [ ] Convolutional Layers
 - [ ] Attention
