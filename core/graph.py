@@ -25,15 +25,3 @@ def draw_dot(root):
         dot.edge(str(id(n1)), str(id(n2)) + n2._op)
     return dot
 
-def topological_sort(root):
-    topo = []
-    visited = set()
-    def dfs(node):
-        if node in visited:
-            return
-        visited.add(node)
-        for child in node._prev:
-            dfs(child)
-        topo.append(node)
-    dfs(root)
-    return topo

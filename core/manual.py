@@ -1,6 +1,5 @@
 from core.engine import Value
 from core.graph import draw_dot
-from core.graph import topological_sort
 
 
 # def lol():
@@ -119,7 +118,26 @@ b.grad = (2.0 * -2.0)
 # 
 # draw_dot(o).render("core/graph", format="png", view=True, cleanup=True)
 
-# final backprop for one neuron
+# # final backprop for one neuron
+# # inputs
+# x1 = Value(2.0, label='x1')
+# x2 = Value(0.0, label='x2')
+# # weights
+# w1 = Value(-3.0, label='w1')
+# w2 = Value(1.0, label='w2')
+# # bias
+# b = Value(6.88137, label='b')
+# 
+# x1w1 = x1*w1; x1w1.label = 'x1*w1'
+# x2w2 = x2*w2; x2w2.label = 'x2*w2'
+# x1w1x2w2 = x1w1 + x2w2; x1w1x2w2.label = 'x1*w1 + x2*w2'
+# n = x1w1x2w2 + b; n.label = 'n'
+# o = n.tanh(); o.label = 'o'
+# 
+# # backward call
+# o.backward()
+# draw_dot(o).render("core/graph", format="png", view=True, cleanup=True)
+
 # inputs
 x1 = Value(2.0, label='x1')
 x2 = Value(0.0, label='x2')
@@ -133,8 +151,9 @@ x1w1 = x1*w1; x1w1.label = 'x1*w1'
 x2w2 = x2*w2; x2w2.label = 'x2*w2'
 x1w1x2w2 = x1w1 + x2w2; x1w1x2w2.label = 'x1*w1 + x2*w2'
 n = x1w1x2w2 + b; n.label = 'n'
-o = n.tanh(); o.label = 'o'
 
-# backward call
+e = (2*n).exp()
+o = (e - 1) / (e + 1)
+o.label = 'o'
 o.backward()
 draw_dot(o).render("core/graph", format="png", view=True, cleanup=True)
